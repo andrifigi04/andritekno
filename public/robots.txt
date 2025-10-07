@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://YOUR_DOMAIN/sitemap.xml
+Host: YOUR_DOMAIN

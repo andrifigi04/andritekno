@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Opsional: font-smoothing & base style */
+html, body, #root { height: 100%; }

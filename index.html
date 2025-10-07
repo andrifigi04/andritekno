@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Favicon & PWA basics -->
+    <link rel="icon" type="image" href="/images/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="format-detection" content="telephone=no, address=no, email=no" />
+
+    <!-- Canonical & hreflang -->
+    <link rel="canonical" href="https://YOUR_DOMAIN/" />
+    <link rel="alternate" href="https://YOUR_DOMAIN/" hreflang="id" />
+    <link rel="alternate" href="https://YOUR_DOMAIN/" hreflang="x-default" />
+
+    <!-- Title & Description -->
+    <title>Andri Tekno — Jual Roda Gerobak UMKM | Jakarta & Sekitarnya</title>
+    <meta name="description" content="Andri Tekno menjual roda gerobak berkualitas untuk kebutuhan gerobak UMKM. Banyak pilihan ukuran & tipe, harga bersahabat, kirim cepat Jakarta & sekitarnya." />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+
+
+   <!-- Open Graph -->
+    <meta property="og:image" content="https://YOUR_DOMAIN/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Andri Tekno — Jual Roda Gerobak UMKM" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://YOUR_DOMAIN/og-cover.jpg" />
+
+
+    <!-- Structured Data: HardwareStore (sesuaikan bila perlu) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HardwareStore",
+      "name": "Andri Tekno",
+      "url": "https://YOUR_DOMAIN/",
+      "image": "https://YOUR_DOMAIN/images/logo.png",
+      "logo": "https://YOUR_DOMAIN/images/logo.png",
+      "telephone": "+6289514549553",
+      "email": "xandri.tech@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jakarta Timur",
+        "addressRegion": "DKI Jakarta",
+        "addressCountry": "ID"
+      },
+      "areaServed": ["Jakarta","Depok","Bekasi","Tangerang","Bogor"]
+    }
+    </script>
+
+    <!-- Tailwind v4 via PostCSS — CSS diimport di /src/main.jsx -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
